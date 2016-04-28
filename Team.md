@@ -9,6 +9,6 @@
 
 ### Supervisors
 
-- Mgr. Luděk Bártek, Ph.D., učo 2154
+- Mgr. Luděk Bártek, Ph.D., učo 2154 **(main supervisor)**
 - doc. RNDr. Tomáš Pitner, Ph.D., učo 94
 - RNDr. Adam Rambousek, Ph.D., učo 60380
