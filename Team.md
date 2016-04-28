@@ -11,3 +11,4 @@
 
 - Mgr. Luděk Bártek, Ph.D., učo 2154
 - doc. RNDr. Tomáš Pitner, Ph.D., učo 94
+- RNDr. Adam Rambousek, Ph.D., učo 60380
