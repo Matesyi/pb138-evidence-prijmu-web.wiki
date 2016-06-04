@@ -57,8 +57,10 @@ OUT format JSON - (ACTIVE and NON-ACTIVE employees)
 >   {personal_number: 2, name: "John", surname: "Plceholder", address:"Testing 6", post_code: 12345, city: "Brno"},
 >   {personal_number: 3, name: "Place", surname: "Holder", address:"Testing 7", post_code: 12345, city: "Brno"}
 > ]
+
 OUT format JSON
 **faktury**
+
 > [
 >   {invoice_id: 1, employee: "11, John Tester", date: "2016/03", price: 3025},
 >   {invoice_id: 2, employee: "11, John Tester", date: "2016/04", price: 871},
