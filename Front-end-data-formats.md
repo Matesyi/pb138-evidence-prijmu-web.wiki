@@ -5,11 +5,11 @@ IN method POST - work_type, price
 
 //work-types.jsp//
 OUT format JSON - 
- [
-  {work_type: "programming", price: 400},
-  {work_type: "coding", price: 200},
-  {work_type: "testing", price: 150}
- ]
+` [`
+  `{work_type: "programming", price: 400},`
+  `{work_type: "coding", price: 200},`
+  `{work_type: "testing", price: 150}`
+ `]`
 
 IN method POST !!!onDelete!!! - work_type 
 
