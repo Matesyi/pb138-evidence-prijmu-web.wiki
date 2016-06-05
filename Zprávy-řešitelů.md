@@ -52,5 +52,5 @@ Všechny servlety které jsem vytvořil zajištují komunikaci s front-endem a b
 V metodě doGet obecně předpřipravuji data, která jsem získal z databáze pro .jsp soubory, do kterých následně data pošlu.
 V metodě doPost validuji data získaná z formuláře, který byl odeslán z .jsp souboru, a předávám je do databáze a následně přesměruji na jiný .jsp soubor.
 
-Použité technologie: Java, Json
-Použité IDE: Intellij Idea
+- Použité technologie: Java, Json.
+- Použité IDE: Intellij Idea.
