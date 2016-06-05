@@ -1,7 +1,5 @@
 # Zprávy řešitelů:
 
-***
-
 ### 1. Lumír Škvařil:
 
 Zpravoval jsem aplikační logiku v jazyce java pro práci s xml databází. To zahrnuje vytvoření potřebných objektů entit a jejich manažerů se základnímu CRUD operacemi, které zprostředkovávají výměnu informací mezi těmito objekty a xml databází.
@@ -15,3 +13,25 @@ Každá entita má v javě tři objekty. Vlastní entitu, kde jsou definovány j
 Generováni čísel id pro všechny tři entity je typu autoincrement bez recyklace. K tomuto účelu jsem vytvořil metodu pro výpočet aktuálního id u každé entity. Tato metoda je volána vždy v rámci metody vytvoření nové entity, tj. jejího vložení do databáze.
 Pro retrieve metody používám standardní xquery. Pro metody create, update a delete potom využívám extended xquery, se kterým dokáže eXist databáze pracovat.
 Jako vstup své části přijímám naplněné objekty definovaných entit, kterými následně modifikuji databázi a jako výstup vracím takovéto objekty naplněné daty z databáze podle zvolených filtrů.
+
+***
+
+### 2. Matěj Karolyi:
+
+V počátečních fázích jsem vydefinoval strukturu obrazovek pro uživatelské rozhraní, což následovalo hned po určení základního uživatelského workflow.
+
+Založil jsem na svém Github účtu repozitář pro projekt a udělil práva jak vývojářům tak vedoucím předmětu.
+Vytvořil jsem Wiki a GH Pages pro projekt a během projektu jsem je také aktualizoval.
+
+Částečně jsem se podílel na návrhu struktury datových entit pro ukládání potřebných položek do databáze (zaměstnanci, typy prací, faktury).
+
+Navrhl jsem vzhled a rozložení jednotlivých obrazovek a zdokumentoval strukturu vstupních a výstupních parametrů pro komunikaci mezi serverovou částí a frontendem.
+
+Pro finální obhajobu projektu jsem vytvořil prezentaci.
+
+Pro svoji práci jsem využil primárně následující technologie, nástroje a knihovny třetích stran:
+
+- JavaServer Pages, HTML, CSS, JavaScript
+- NetBeans IDE 8.1, Jetty 9.3.8, Preprocesor Less
+- Bootstrap, jQuery, jQueryUI, jQuery redirect, Simple Data Grid
+
