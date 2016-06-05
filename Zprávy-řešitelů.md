@@ -35,3 +35,22 @@ Pro svoji práci jsem využil primárně následující technologie, nástroje a
 - NetBeans IDE 8.1, Jetty 9.3.8, Preprocesor Less
 - Bootstrap, jQuery, jQueryUI, jQuery redirect, Simple Data Grid
 
+
+***
+
+### 3. Lukáš Kotol:
+
+Mým úkolem v projektu bylo propojit front-end s back-endem pomocí serveru Jetty a Servletů tak, abych využil předpřipravené metody mých kolegů.
+
+Na začátku jsem vytvořil java třídu pro spuštění jetty serveru.
+
+Poté jsem pokračoval s mapováním url adres na jednotlivé .jsp soubory. Toto mapování jsem vydefinoval v souboru web.xml, kde jsem si zaregistroval postupně všechny url adresy, které jsem chtěl využívat. Zároveň s registrací jsem v souboru web.xml uvedl na který servlet se má požadavek přesměrovat. 
+
+Díky mapování v souboru web.xml jsem zavedl user-friendly url adresy.
+
+Všechny servlety které jsem vytvořil zajištují komunikaci s front-endem a back-endem pomocí metod doPost a doGet.
+V metodě doGet obecně předpřipravuji data, která jsem získal z databáze pro .jsp soubory, do kterých následně data pošlu.
+V metodě doPost validuji data získaná z formuláře, který byl odeslán z .jsp souboru, a předávám je do databáze a následně přesměruji na jiný .jsp soubor.
+
+Použité technologie: Java, Json
+Použité IDE: Intellij Idea
