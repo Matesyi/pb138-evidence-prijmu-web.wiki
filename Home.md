@@ -1,6 +1,6 @@
 # pb138 Evidence příjmů (web)
 
-Oficiální zadání:
+## Oficiální zadání:
 
 Studenti navrhnou a implementují webovou aplikaci na platformě Java, která umožní:
 
@@ -11,7 +11,7 @@ Studenti navrhnou a implementují webovou aplikaci na platformě Java, která um
 Aplikace bude zprovozněna v JSP/Servlet kontejneru Jetty.
 
 
-Prvotní rozdělení rolí:
+## Prvotní rozdělení rolí:
 
 1. Grafické uživatelské rozhraní html stránky: Matěj Karolyi
 
@@ -24,9 +24,9 @@ výpis faktur: Miloš Šilhár
 4. Práce s jetty serverem - která stránka se má na který požadavek zobrazit a které metody se mají zavolat, aby se vypsala data: Lukáš Kotol
 
 
-Zprávy řešitelů:
+## Zprávy řešitelů:
 
-1. Lumír Škvařil:
+### 1. Lumír Škvařil:
 
 Zpravoval jsem aplikační logiku v jazyce java pro práci s xml databází. To zahrnuje vytvoření potřebných objektů entit a jejich manažerů se základnímu CRUD operacemi, které zprostředkovávají výměnu informací mezi těmito objekty a xml databází.
 Jako databázi využívám nativní xml databázi eXist. Prvním krokem bylo vložení správně strukturovaného iniciačního xml souboru do databáze (jeho kopii lze nalézt v soborech na Githubu jako WorkEvidenceInit). Dále potom již v jazyce java vytvoření metody, která zajišťuje provedení xquery dotazů na tomto souboru v eXist databázi. K tomuto účelu jsem vytvořil metodu, která je volána při každé databázové operaci, přičemž jejím parametrem je String obsahující daný xquery dotaz.
