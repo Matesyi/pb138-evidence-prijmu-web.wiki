@@ -54,3 +54,20 @@ V metodě doPost validuji data získaná z formuláře, který byl odeslán z .j
 
 - Použité technologie: Java, Json.
 - Použité IDE: Intellij Idea.
+
+***
+
+### 4. Miloš Šilhár:
+
+Na tomto projekte som mal na starosti generovanie faktúr z navrhnutej entity Invoice na výstupné formáty, konktrétne tieto formáty boli docbook a pdf.
+
+Prvým krokom bolo navrhnutie docbook štruktúry v nástroji XMLmind. Vytvorenú štruktúru som spracoval v java kóde, kde ju dynamicky vytváram. Následne je táto štruktúra validovaná proti XML schéme pre docbook v5.0.
+
+Pre vytvorenie výstupu vo formáte pdf som použil napísane transformačné štýly pre docbook. Pomocou nich je formát docbooku pretransformovaný na XML-FO formát. Ten sa následne pretransformuje pomocou Apache FOP na PDF.
+
+Taktiež som sa podielal na prvotnom rozbehnutí Jetty servera, nastavení podpory jsp súborov a ukážky použitia servletov. Pre exist databázu som vytvoril lokálny maven repozitár pre potrebné jar súbory na nadviazanie spojenia s databázov.
+
+Použité technológie:
+- Java
+- Docbook XSL Stylesheets, Docbook Schemas, Apache FOP, Saxon-HE
+- Použité IDE: Netbeans 8.1, XMLmind
